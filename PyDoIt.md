@@ -26,3 +26,6 @@ In [2]: !doit -f doIt1.py
 
 In [3]: %edit -x hello.txt
 ```
+
+# Used By
+* https://github.com/getnikola/nikola
