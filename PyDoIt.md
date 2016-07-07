@@ -1,5 +1,10 @@
 http://pydoit.org
 
+```ipython
+In [1]: pip install doit
+```
+
+
 ```python
 def task_hello():
     """hello"""
@@ -16,8 +21,8 @@ def task_hello():
 ```
 
 ```bash
-!doit -f doIt1.py
+In [2]: !doit -f doIt1.py
 .    hello
 
-%edit -x hello.txt
+In [3]: %edit -x hello.txt
 ```
