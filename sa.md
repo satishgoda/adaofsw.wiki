@@ -13,3 +13,7 @@ http://250bpm.com/concepts
 http://codecondo.com/28-free-books-for-learning-software-architecture/
 
 http://www.softwarearchitecturebook.com/2009/12/object-soup/
+
+http://c2.com/cgi/wiki?SelfOrganizingSoftware
+
+https://en.wikipedia.org/wiki/Self-organization
