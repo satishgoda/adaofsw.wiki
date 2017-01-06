@@ -1,0 +1,28 @@
+DISCLAIMER::
+
+    The content on this page is from https://jupyter.org
+
+The Jupyter Notebook is based on a set of open standards for interactive computing. Think HTML and CSS for interactive computing on the web. These open standards can be leveraged by third party developers to build customized applications with embedded interactive computing.
+
+.. contents:: Table of Contents  
+    :backlinks: top
+
+The Notebook Document Format
+==========================
+
+Jupyter Notebooks are an **open document format** based on **JSON**. They contain a complete record of the user's sessions and embed
+
+1. code, 
+2. narrative text, 
+3. equations and 
+4. rich output.
+
+Interactive Computing Protocol
+===========================
+
+The Notebook communicates with **computational Kerners** using the Interactive Computing Protocol, an open network protocol based on JSON data over **ZMQ** and **WebSockets**.
+
+The Kernel
+=========
+
+Kernels are processes that run interactive code in a particular programming language and return output to the user. Kernels also respond to tab completion and introspection requests.
