@@ -1,0 +1,37 @@
+- https://en.wikipedia.org/wiki/Microservices
+- https://martinfowler.com/articles/microservices.html
+- http://microservices.io
+- https://github.com/codeinthehole/codeinthehole.com/wiki/Microservices
+- https://github.com/ngEdmundas/awesome-technology/wiki/Microservices
+- https://github.com/lackerman/cool-resources/wiki/Microservices
+- https://www.ca.com/us/why-ca/microservices-architecture.html
+- https://www.nginx.com/solutions/microservices
+- https://www.nginx.com/blog/introduction-to-microservices
+- https://www.programmableweb.com/news/why-netflix-moved-to-microservices-architecture/elsewhere-web/2016/04/02
+- https://dzone.com/articles/adopting-microservices-netflix
+- https://www.infoq.com/presentations/netflix-chaos-microservices
+- https://www.programmableweb.com/api-university/microservices-101-understanding-and-leveraging-microservices
+- https://www.programmableweb.com/news/how-netflix-oss-helps-companies-build-microservices-architectures/analysis/2016/12/16
+
+
+Examples
+--------
+
+- http://eventuate.io/exampleapps.html
+- https://www.nginx.com/blog/microservices-at-netflix-architectural-best-practices/#videos
+
+Books
+-------
+
+- http://transform.ca.com/rs/117-QWV-692/images/CA%20Technologies%20-%20OReilly%20Microservice%20Architecture%20eBook.pdf
+
+
+Training
+--------
+
+- https://www.pluralsight.com/courses/microservices-architecture
+
+Todo
+----
+
+- https://www.infoq.com/vendorcontent/show.action?vcr=4348&primaryTopicId=2498&vcrPlace=BOTTOM&pageType=PRESENTATION_PAGE&vcrReferrer=https%3A%2F%2Fwww.infoq.com%2Fpresentations%2Fnetflix-chaos-microservices&utm_source=infoq&utm_medium=VCR&utm_campaign=vcr_presentations_click&utm_content=bottom
